@@ -1,0 +1,122 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model User {
+  id           Int            @id @default(autoincrement())
+  email        String         @unique
+  name         String
+  passwordHash String
+  role         Role           @default(USER)
+  country      String         @default("KE")
+  createdAt    DateTime       @default(now())
+  plans        Plan[]
+  moods        MoodEntry[]
+  journals     JournalEntry[]
+  favourites   Favourite[]
+  rsvps        EventRsvp[]
+}
+
+model Exercise {
+  id          Int            @id @default(autoincrement())
+  title       String
+  description String
+  category    String
+  durationMin Int            @default(10)
+  inhale      Int
+  hold        Int            @default(0)
+  exhale      Int
+  holdOut     Int            @default(0)
+  theme       String         @default("teal")
+  favourites  Favourite[]
+  plans       PlanExercise[]
+}
+
+model Plan {
+  id        Int            @id @default(autoincrement())
+  name      String
+  userId    Int
+  user      User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exercises PlanExercise[]
+  createdAt DateTime       @default(now())
+}
+
+model PlanExercise {
+  id         Int      @id @default(autoincrement())
+  planId     Int
+  exerciseId Int
+  position   Int
+  plan       Plan     @relation(fields: [planId], references: [id], onDelete: Cascade)
+  exercise   Exercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+  @@unique([planId, exerciseId])
+}
+
+model Favourite {
+  userId     Int
+  exerciseId Int
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exercise   Exercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+  @@id([userId, exerciseId])
+}
+
+model MoodEntry {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  score     Int
+  note      String?
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model JournalEntry {
+  id         Int      @id @default(autoincrement())
+  userId     Int
+  title      String
+  contentEnc String
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model Event {
+  id          Int         @id @default(autoincrement())
+  title       String
+  description String
+  location    String
+  startsAt    DateTime
+  capacity    Int
+  rsvps       EventRsvp[]
+}
+
+model EventRsvp {
+  userId  Int
+  eventId Int
+  user    User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  event   Event @relation(fields: [eventId], references: [id], onDelete: Cascade)
+
+  @@id([userId, eventId])
+}
+
+model SupportContact {
+  id          Int    @id @default(autoincrement())
+  name        String
+  phone       String
+  description String
+  country     String
+  hours       String @default("24/7")
+}
