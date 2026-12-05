@@ -25,7 +25,7 @@ Every file has exactly one owner (see `docs/TEAM_SPLIT.md`). Edit your entry so 
 - **Client:** `SupportPage`, `EventsPage`, `JournalTab`
 - **Tests:** `app.e2e-spec.ts` (401/403/validation), `journal.service.spec.ts`, `events.service.spec.ts`
 - **QA and Ops:** ran the unit and e2e suites on the merged `main`, regression pass of every page locally and on the live site, diagnosed the seed, environment and encryption-key problems, rotated secrets, changed the admin password, took the screenshots in `docs/screenshots`, wrote `DEPLOYMENT.md`, deployed the API on Render and the client on Vercel
-- **Pull requests:** #1 (database layer) and the documentation and screenshots pull request
+- **Pull requests:** #1 (database layer), #4 and #6 (documentation and screenshots)
 
 ## Shared
 
