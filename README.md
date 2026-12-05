@@ -32,18 +32,23 @@ NestJS · Prisma · PostgreSQL · JWT / Passport · class-validator · Jest + Su
 ```bash
 # 1. API
 cd api
-cp .env.example .env          # fill DATABASE_URL, JWT_SECRET, ENCRYPTION_KEY
+cp .env.example .env     # fill DATABASE_URL, DIRECT_URL, JWT_SECRET, ENCRYPTION_KEY
 npm install
-npx prisma migrate dev --name init
+npx prisma migrate dev   # applies the migrations in api/prisma/migrations
 npx prisma db seed
-npm run start:dev             # http://localhost:3000
+npm run start:dev        # http://localhost:3000
 
 # 2. Client (new terminal)
 cd client
-cp .env.example .env          # VITE_API_URL=http://localhost:3000
+cp .env.example .env     # VITE_API_URL=http://localhost:3000
 npm install
-npm run dev                   # http://localhost:5173
+npm run dev              # http://localhost:5173
 ```
+
+Database: use a local PostgreSQL or a hosted one such as Supabase. For Supabase,
+`DATABASE_URL` is the transaction pooler string (port 6543, add `?pgbouncer=true`) and
+`DIRECT_URL` is the session pooler string (port 5432). For a local database, set both to the same URL.
+Generate secrets with `node -p "require('crypto').randomBytes(32).toString('hex')"`.
 
 Demo logins after seeding: `demo@jasiri.app` / `Password123!` 
 
