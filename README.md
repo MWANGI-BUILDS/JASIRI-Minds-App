@@ -25,7 +25,9 @@ UN Sustainable Development Goal 3 asks for good health and well-being for all, i
 
 ## Tech stack
 
-NestJS · Prisma · PostgreSQL · JWT / Passport · class-validator · Jest + Supertest · React 18 · Vite · React Router
+NestJS · Prisma · PostgreSQL (Supabase, with Row Level Security) · JWT / Passport · class-validator · Jest + Supertest · React 18 · Vite · React Router
+
+Hosted on Vercel (client), Render (API) and Supabase (database).
 
 ## Setup
 
@@ -50,7 +52,7 @@ Database: use a local PostgreSQL or a hosted one such as Supabase. For Supabase,
 `DIRECT_URL` is the session pooler string (port 5432). For a local database, set both to the same URL.
 Generate secrets with `node -p "require('crypto').randomBytes(32).toString('hex')"`.
 
-Demo logins after seeding: `demo@jasiri.app` / `Password123!` 
+Demo login after seeding: `demo@jasiri.app` / `Password123!`
 
 ## Tests
 
@@ -72,7 +74,6 @@ npm run test:e2e  # e2e: 401/403 role checks, DTO validation, public support rou
 | Events | `GET /events`, `POST /events` (ADMIN), `POST/DELETE /events/:id/rsvp` |
 | Support | `GET /support?country=KE` (public) |
 
-## Screenshots
 
 ## Screenshots
 
@@ -83,6 +84,12 @@ npm run test:e2e  # e2e: 401/403 role checks, DTO validation, public support rou
 | ![Events](docs/screenshots/07-events.png) | ![Mood check-in](docs/screenshots/08-checkin-mood.png) | ![Journal](docs/screenshots/09-journal.png) |
 | ![Profile](docs/screenshots/10-profile.png) | ![Support](docs/screenshots/11-support.png) | |
 
+## More documentation
+
+- [DEPLOYMENT.md](DEPLOYMENT.md): how the app was deployed and the issues we resolved
+- [CONTRIBUTIONS.md](CONTRIBUTIONS.md): what each team member built
+- [docs/TEAM_SPLIT.md](docs/TEAM_SPLIT.md) and [docs/BRANCHING.md](docs/BRANCHING.md): ownership and workflow
+
 ## Safety and privacy notes
 
-JASIRI Minds is not a medical service and does not diagnose. Verify every crisis number in `api/prisma/seed.ts` before launch. Collect only what is needed, and follow POPIA (South Africa) and the Kenya Data Protection Act.
+JASIRI Minds is not a medical service and does not diagnose. Crisis numbers were checked against each organisation's official website on 05/12/2026. Collect only what is needed, and follow POPIA (South Africa) and the Kenya Data Protection Act.
