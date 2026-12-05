@@ -4,8 +4,8 @@
 
 **Team:** Michael Mwangi · Sandisiwe Phillip · Ann Waithera
 
-**Live app:** `<add Vercel URL>`  
-**Live API:** `<add Render URL>`
+**Live app:** https://jasiri-minds.vercel.app  
+**Live API:** https://jasiri-minds-app.onrender.com
 
 ## Why this project (SDG 3)
 
