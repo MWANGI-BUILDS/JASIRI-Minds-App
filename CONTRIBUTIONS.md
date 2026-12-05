@@ -9,6 +9,7 @@ Every file has exactly one owner (see `docs/TEAM_SPLIT.md`). Edit your entry so 
 - **API:** `auth` (register, login, JWT strategy, `JwtAuthGuard`, `RolesGuard`, `@Roles`), `users` (profile), `mood` (check-ins plus the **weekly insights advanced feature**)
 - **Client:** `AuthContext`, `ProtectedRoute`, `SplashPage`, `LoginPage`, `RegisterPage`, `ProfilePage`, `CheckInPage` and `MoodTab`
 - **Tests:** `auth.service.spec.ts`, `mood.utils.spec.ts`
+-  **Docs:** https://github.com/MWANGI-BUILDS/JASIRI-Minds-App/pull/3 
 
 ## Sandisiwe Phillip: Frontend Lead, Exercises and Player
 
@@ -16,7 +17,7 @@ Every file has exactly one owner (see `docs/TEAM_SPLIT.md`). Edit your entry so 
 - **Client pages:** `HomePage` (plans, recommended, create-plan modal), `ExplorePage`, `BreathingPage` (animated player), `ExerciseCard`, `ExerciseArt`, `lib/breathing.js`
 - **API:** `exercises` (search, filter, bookmarks, admin create), `plans` (create, list, owner-only delete)
 - **Tests:** `exercises.service.spec.ts`, `plans.service.spec.ts`
-- **Docs:** screenshots and UI walkthrough for the demo
+- **Docs:** https://github.com/MWANGI-BUILDS/JASIRI-Minds-App/pull/2  and UI walkthrough for the demo
 
 ## Ann Waithera: Database, QA and Deployment
 
