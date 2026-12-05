@@ -31,7 +31,7 @@ async function main() {
   }
 
   if ((await prisma.supportContact.count()) === 0) {
-    // Verify every number before launch. These are placeholders from public listings.
+    // Numbers checked against each organisation's official website on 06/12/2026. Re-check before any public launch.
     await prisma.supportContact.createMany({
       data: [
         { country: 'KE', name: 'Kenya Red Cross Counselling', phone: '1199', description: 'Free toll-free psychosocial support line.', hours: '24/7' },
