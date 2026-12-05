@@ -20,12 +20,11 @@ Every file has exactly one owner (see `docs/TEAM_SPLIT.md`). Edit your entry so 
 
 ## Ann Waithera: Database, QA and Deployment
 
-- **Database:** `schema.prisma` (10 models, composite keys, indexes), `seed.ts`, Prisma module and service, Supabase PostgreSQL setup, `init` and `enable_rls` migrations, `directUrl` configuration
+- **Database:** `schema.prisma`, migrations, `seed.ts` (exercises, events, crisis contacts, demo users), Prisma module and service, hosted PostgreSQL
 - **API:** `support` (public crisis contacts), `journal` (AES-256-GCM encryption), `events` (RSVP with capacity checks, admin create)
 - **Client:** `SupportPage`, `EventsPage`, `JournalTab`
 - **Tests:** `app.e2e-spec.ts` (401/403/validation), `journal.service.spec.ts`, `events.service.spec.ts`
-- **QA and Ops:** ran the unit and e2e suites on the merged `main`, regression pass of every page locally and on the live site, diagnosed the seed, environment and encryption-key problems, rotated secrets, changed the admin password, took the screenshots in `docs/screenshots`, wrote `DEPLOYMENT.md`, deployed the API on Render and the client on Vercel
-- **Pull requests:** #1 (database layer) and the documentation and screenshots pull request
+- **QA and Ops:** full regression pass, `DEPLOYMENT.md`, deploying API and client, demo rehearsal
 
 ## Shared
 

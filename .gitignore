@@ -18,7 +18,3 @@ Thumbs.db
 # editor
 .vscode/
 .idea/
-
-# Vercel and Vite local folders
-.vercel/
-.vite/
