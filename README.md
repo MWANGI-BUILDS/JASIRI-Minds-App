@@ -69,7 +69,14 @@ npm run test:e2e  # e2e: 401/403 role checks, DTO validation, public support rou
 
 ## Screenshots
 
-Add screenshots of: splash, home, breathing player, explore, events, check-in, profile.
+## Screenshots
+
+| | | |
+|---|---|---|
+| ![Splash](docs/screenshots/01-splash.png) | ![Login](docs/screenshots/02-login.png) | ![Home](docs/screenshots/03-home.png) |
+| ![Recommended exercises](docs/screenshots/04-home-exercises.png) | ![Explore](docs/screenshots/05-explore.png) | ![Breathing player](docs/screenshots/06-breathing.png) |
+| ![Events](docs/screenshots/07-events.png) | ![Mood check-in](docs/screenshots/08-checkin-mood.png) | ![Journal](docs/screenshots/09-journal.png) |
+| ![Profile](docs/screenshots/10-profile.png) | ![Support](docs/screenshots/11-support.png) | |
 
 ## Safety and privacy notes
 
