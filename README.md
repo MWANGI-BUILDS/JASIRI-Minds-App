@@ -84,6 +84,12 @@ npm run test:e2e  # e2e: 401/403 role checks, DTO validation, public support rou
 | ![Events](docs/screenshots/07-events.png) | ![Mood check-in](docs/screenshots/08-checkin-mood.png) | ![Journal](docs/screenshots/09-journal.png) |
 | ![Profile](docs/screenshots/10-profile.png) | ![Support](docs/screenshots/11-support.png) | |
 
+### Live deployment
+
+| | |
+|---|---|
+| ![Live home](docs/screenshots/12-live-home.png) | ![Live check-in](docs/screenshots/13-live-checkin.png) |
+
 ## More documentation
 
 - [DEPLOYMENT.md](DEPLOYMENT.md): how the app was deployed and the issues we resolved
