@@ -45,7 +45,7 @@ npm install
 npm run dev                   # http://localhost:5173
 ```
 
-Demo logins after seeding: `demo@jasiri.app` / `Password123!` and `admin@jasiri.app` / `Admin123!`.
+Demo logins after seeding: `demo@jasiri.app` / `Password123!` 
 
 ## Tests
 
