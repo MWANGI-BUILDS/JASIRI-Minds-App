@@ -98,4 +98,4 @@ npm run test:e2e  # e2e: 401/403 role checks, DTO validation, public support rou
 
 ## Safety and privacy notes
 
-JASIRI Minds is not a medical service and does not diagnose. Crisis numbers were checked against each organisation's official website on 05/12/2026. Collect only what is needed, and follow POPIA (South Africa) and the Kenya Data Protection Act.
+JASIRI Minds is not a medical service and does not diagnose. Crisis numbers were checked against each organisation's official website on 06/12/2026. Collect only what is needed, and follow POPIA (South Africa) and the Kenya Data Protection Act.
